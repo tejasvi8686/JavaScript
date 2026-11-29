@@ -18,7 +18,7 @@ export default function TodoApp() {
     setTodos(prev => [...prev, newTodo]);
     setText("");
   };
-
+ 
   const deleteTodo = (id: string) => {
     setTodos(prev => prev.filter(item => item.id !== id));
   };
