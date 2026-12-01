@@ -25,14 +25,26 @@
 
 ## Roz ka 1.5 ghanta (Mon–Fri)
 
+**1 ghanta code + 30 min English** (1 Dec 2026 se)
+
 | Time | Kya karna hai |
 |---|---|
 | 9:00 – 9:10 | **Warm-up:** kal ka problem `testing.js` mein bina dekhe likho |
-| 9:10 – 9:55 | **Coding:** ek naya problem |
-| 9:55 – 10:20 | **Aaj ka round** (neeche table dekho) |
-| 10:20 – 10:30 | Aaj ka problem **English mein bol ke** samjhao, galtiyan note karo, commit karo |
+| 9:10 – 9:40 | **Coding:** ek naya problem |
+| 9:40 – 10:00 | **Aaj ka round** (neeche table dekho), phir commit |
+| 10:00 – 10:30 | **English** (neeche dekho) |
 
-| Din | 9:55 – 10:20 wala round |
+### English ke 30 min 🗣️
+
+Interview mein English **bolni** padti hai, isliye sirf padhna kaafi nahi.
+
+| Time | Kya karna hai |
+|---|---|
+| 10 min | **Zor se padho:** [react.dev](https://react.dev/learn) ka ek chhota hissa, ya apne project notes. Tech English + pronunciation, dono ek saath |
+| 15 min | **Bolo:** aaj ka problem ya concept English mein samjhao, ya ek HR answer. **Phone pe record karo** aur ek baar suno |
+| 5 min | **Likho:** 3 naye words / phrases, aur apni 1–2 galtiyan (jaise "I has" → "I have") |
+
+| Din | 9:40 – 10:00 wala round |
 |---|---|
 | Mon | JavaScript concept |
 | Tue | React Native concept |

@@ -10,6 +10,18 @@
 
 function countVowels(str) {
   // Write your code here
+
+  let count = 0;
+
+  for (let i = 0; i < str.length; i++) {
+    console.log("i=======>", i);
+    
+    if ("aeiouAEIOU".includes(str[i])) {
+      count = count + 1;
+    }
+  }
+
+  return count;
 }
 
 // ---- Tests (don't edit below) ----
@@ -24,5 +36,11 @@ const tests = [
 for (const [input, expected] of tests) {
   const got = countVowels(...input);
   const pass = JSON.stringify(got) === JSON.stringify(expected);
-  console.log(pass ? "PASS" : "FAIL", JSON.stringify(input), "->", JSON.stringify(got), pass ? "" : `(expected ${JSON.stringify(expected)})`);
+  console.log(
+    pass ? "PASS" : "FAIL",
+    JSON.stringify(input),
+    "->",
+    JSON.stringify(got),
+    pass ? "" : `(expected ${JSON.stringify(expected)})`,
+  );
 }

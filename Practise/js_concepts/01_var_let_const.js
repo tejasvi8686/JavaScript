@@ -68,11 +68,13 @@ run("4a", () => {
   console.log("   x =", x);
   var x = 5;
 });
-// Mera guess:
+// Mera guess: error. Asli result: undefined. var hoist hota hai aur pehle se undefined set hota hai
+// (room book + chaabi mil gayi, par room khaali).
 
 console.log("\n--- Experiment 4b: let ---");
 run("4b", () => {
   console.log("   y =", y);
   let y = 5;
 });
-// Mera guess:
+// Asli result: ReferenceError. let/const bhi hoist hote hain, par apni line tak TDZ (temporal dead zone)  mein rehte hain
+// (chaabi check-in pe milti hai). Isliye galti turant pakdi jaati hai.
